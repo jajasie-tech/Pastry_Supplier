@@ -50,3 +50,11 @@ DELETE FROM user_passwords;
 ALTER TABLE client AUTO_INCREMENT = 1;
 ALTER TABLE baker AUTO_INCREMENT = 1;
 ALTER TABLE user_passwords AUTO_INCREMENT = 1;
+
+
+for deletion recycle bin
+------------------------------------------------------------
+ALTER TABLE client
+ADD COLUMN deleted_by VARCHAR(255) NULL,
+ADD COLUMN deleted_at DATETIME NULL,
+ADD COLUMN image_name VARCHAR(255) NULL;
